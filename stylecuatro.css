@@ -1,0 +1,178 @@
+/* --------------------------------------
+   Estilo — Educación Física y Aprendizaje Activo
+   stylecuatro.css
+   -------------------------------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,300..900;1,300..900&family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Sour Gummy", "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #f6f9f3 0%, #e3f2d8 50%, #d4ecc7 100%);
+  color: #333;
+  line-height: 1.7;
+}
+
+/* ------------------------------
+   ENCABEZADO
+   ------------------------------ */
+header {
+  background: linear-gradient(135deg, #88b66b, #b5d98a);
+  color: #fff;
+  text-align: center;
+  padding: 2.8rem 1rem;
+  border-radius: 0 0 50px 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+.subtitulo {
+  font-size: 1rem;
+  font-style: italic;
+  margin-top: 0.4rem;
+  opacity: 0.9;
+}
+
+/* ------------------------------
+   BOTÓN DE REGRESO
+   ------------------------------ */
+.back {
+  list-style: none;
+  margin: 10px;
+}
+
+.atras {
+  height: 25px;
+  width: 25px;
+  transition: transform 0.2s ease;
+}
+
+.atras:hover {
+  transform: scale(1.15);
+}
+
+/* ------------------------------
+   TARJETAS DE CONTENIDO
+   ------------------------------ */
+.contenido {
+  max-width: 1000px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 0 1rem;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+  transform: scale(1.01);
+}
+
+/* Alternancia izquierda-derecha */
+.tarjeta.invertida {
+  flex-direction: column-reverse;
+}
+
+/* Imagen dentro de tarjeta */
+.tarjeta .imagen {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4faef;
+}
+
+.tarjeta .imagen img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 20px;
+  margin: 1.2rem;
+  transition: transform 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta .imagen img:hover {
+  transform: scale(1.03);
+}
+
+/* Texto */
+.tarjeta .texto {
+  padding: 1.8rem;
+}
+
+.tarjeta h2 {
+  color: #497a33;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.tarjeta p, .tarjeta li {
+  font-size: 1rem;
+  text-align: justify;
+}
+
+.tarjeta ul {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+  list-style-type: square;
+}
+
+/* ------------------------------
+   PIE DE PÁGINA
+   ------------------------------ */
+footer {
+  background-color: #88b66b;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-radius: 40px 40px 0 0;
+  font-size: 0.95rem;
+  margin-top: 2rem;
+  box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.info-footer p {
+  margin: 3px 0;
+}
+
+.copy {
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+/* ------------------------------
+   RESPONSIVE
+   ------------------------------ */
+@media (min-width: 850px) {
+  .tarjeta {
+    flex-direction: row;
+    align-items: center;
+  }
+  .tarjeta.invertida {
+    flex-direction: row-reverse;
+  }
+  .tarjeta .imagen, .tarjeta .texto {
+    flex: 1;
+  }
+  .tarjeta .texto {
+    padding: 2rem 3rem;
+  }
+}

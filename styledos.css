@@ -1,0 +1,152 @@
+/* --------------------------------------
+   Estilo general — Página del Proyecto
+   styledos.css (versión con cajones)
+   -------------------------------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,300..900;1,300..900&family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Sour Gummy", "Poppins", sans-serif;
+}
+
+body {
+  background-color: #eaf0f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ------------------------------
+   ENCABEZADO
+   ------------------------------ */
+header {
+  background: linear-gradient(135deg, #bac246, #bac246);
+  color: #fff;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-radius: 0 0 40px 40px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.subtitulo {
+  font-size: 1rem;
+  font-style: italic;
+  margin-top: 0.5rem;
+  opacity: 0.9;
+}
+
+/* ------------------------------
+   BOTÓN DE REGRESO
+   ------------------------------ */
+.back {
+  list-style: none;
+  margin: 10px;
+}
+
+.atras {
+  height: 25px;
+  width: 25px;
+  transition: transform 0.2s ease;
+}
+
+.atras:hover {
+  transform: scale(1.15);
+}
+
+/* ------------------------------
+   CONTENIDO PRINCIPAL
+   ------------------------------ */
+.contenido {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem 1.5rem;
+}
+
+/* CAJONES DESPLEGABLES */
+details.bloque {
+  background-color: #f8fbfc;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+details.bloque summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #2f4b63;
+  padding: 1rem 1.5rem;
+  background-color: #dce6f1;
+  border-radius: 20px 20px 0 0;
+  list-style: none;
+  position: relative;
+  transition: background-color 0.3s;
+}
+
+/* Icono de despliegue */
+details.bloque summary::after {
+  content: "+";
+  position: absolute;
+  right: 1.5rem;
+  font-size: 1.5rem;
+  color: #2f4b63;
+  transition: transform 0.3s;
+}
+
+details[open] summary::after {
+  content: "–";
+  transform: rotate(180deg);
+}
+
+/* Contenido interno */
+details.bloque p {
+  padding: 0 1.5rem 1rem 1.5rem;
+  text-align: justify;
+  font-size: 1rem;
+}
+
+/* Animación de apertura */
+details[open] {
+  transform: scale(1.01);
+}
+
+/* Hover del título */
+details.bloque summary:hover {
+  background-color: #c7d6ea;
+}
+
+/* ------------------------------
+   PIE DE PÁGINA
+   ------------------------------ */
+footer {
+  background-color: #bac246;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-radius: 40px 40px 0 0;
+  font-size: 0.95rem;
+  margin-top: 2rem;
+  box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.info-footer p {
+  margin: 3px 0;
+}
+
+.copy {
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+
+

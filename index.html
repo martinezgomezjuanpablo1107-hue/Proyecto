@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Proyecto Pedagógico de Aula</title>
+</head>
+
+<body>
+
+  <!-- Encabezado principal -->
+  <header class="header">
+    <h1>Transformando la percepción de las matemáticas a través del aprendizaje activo</h1>
+    <p class="subtitulo">Un proyecto pedagógico que une la educación física y las matemáticas en el aula de primaria</p>
+  </header>
+
+  <!-- Menú principal -->
+  <nav id="menu">
+    <ul>
+      <li id="menuprincipal"><a href="paginados.html">Proyecto</a></li>
+      <li id="menuprincipal"><a href="paginatres.html">Matemáticas</a></li>
+      <li id="menuprincipal"><a href="paginacuatro.html">Educación Física</a></li>
+    </ul>
+  </nav>
+
+  <!-- Slider de imágenes -->
+  <div class="contenedor">
+    <div class="slideshow-container">
+      
+      <div class="mySlides fade">
+        <img src="img/e2cfc042-1df7-4b1d-be8e-0963f8f9d39b.png" style="width:500px">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="img/dd276369-b760-46df-b94b-c7d7433acfbe.png" style="width:500px">
+      </div>
+
+      <div class="mySlides fade">
+        <img src="img/84799e39-0283-497e-a2a7-a879b49a6f9e.png" style="width:300px">
+      </div>
+
+      <!-- Controles del slider -->
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+
+    <div style="text-align:center">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+  </div>
+
+  <!-- Contenido principal -->
+  <main class="contenido">
+
+    <section class="bloque">
+      <h2>Introducción</h2>
+      <p>
+        Este proyecto busca transformar la manera en que los estudiantes de segundo grado aprenden matemáticas, 
+        integrando la educación física como herramienta para un aprendizaje más dinámico y divertido. 
+        Mediante actividades lúdicas y movimiento, los niños no solo comprenden los conceptos de multiplicación, 
+        sino que también fortalecen la concentración, la coordinación y el trabajo en equipo.
+      </p>
+    </section>
+
+    <section class="bloque">
+      <h2>Justificación</h2>
+      <p>
+        Enseñar matemáticas a través del cuerpo y el movimiento permite que los estudiantes vivan el aprendizaje 
+        de una manera significativa. Este enfoque kinestésico ayuda a romper la idea de que las matemáticas son 
+        difíciles o aburridas, fomentando el entusiasmo y la confianza en sí mismos.
+      </p>
+    </section>
+
+    <section class="bloque doble">
+      <div class="columna">
+        <h2>Objetivo general</h2>
+        <p>
+          Desarrollar las habilidades matemáticas de los estudiantes de segundo grado 
+          mediante actividades lúdicas físicas que promuevan el aprendizaje activo.
+        </p>
+      </div>
+      <div class="columna">
+        <h2>Objetivos específicos</h2>
+        <ul>
+          <li>Diseñar actividades motrices recreativas que integren conceptos matemáticos.</li>
+          <li>Estimular el pensamiento lógico-matemático a través del movimiento corporal.</li>
+          <li>Evaluar la efectividad de las actividades físicas en el aprendizaje.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página institucional -->
+  <footer>
+    <div class="info-footer">
+      <p>Carrera 9 #7-43, Zipaquirá 250252 · 05 km</p>
+      <p>Tel: +57 316 6060607</p>
+      <p>Colegio del Rosario Zipaquirá</p>
+    </div>
+    <div class="copy">
+      <p>&copy; 2025 Proyecto Pedagógico de Aula — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Script del slider -->
+  <script>
+    let slideIndex = 1;
+    showSlides(slideIndex);
+
+    function plusSlides(n) { showSlides(slideIndex += n); }
+    function currentSlide(n) { showSlides(slideIndex = n); }
+
+    function showSlides(n) {
+      let i;
+      let slides = document.getElementsByClassName("mySlides");
+      let dots = document.getElementsByClassName("dot");
+      if (n > slides.length) { slideIndex = 1 }
+      if (n < 1) { slideIndex = slides.length }
+      for (i = 0; i < slides.length; i++) { slides[i].style.display = "none"; }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex - 1].style.display = "block";
+      dots[slideIndex - 1].className += " active";
+    }
+  </script>
+
+</body>
+</html>

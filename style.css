@@ -1,0 +1,237 @@
+/* ------------------------------
+   Estilo general del sitio
+   Proyecto Pedagógico de Aula
+   ------------------------------ */
+
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,300..900;1,300..900&family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Sour Gummy", "Poppins", sans-serif;
+}
+
+body {
+  background-color: #eaf0f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ------------------------------
+   ENCABEZADO
+   ------------------------------ */
+header {
+  background: linear-gradient(135deg, #8ea9c4, #8ea9c4);
+  color: #fff;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-radius: 0 0 40px 40px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.subtitulo {
+  font-size: 1rem;
+  font-style: italic;
+  margin-top: 0.5rem;
+  opacity: 0.9;
+}
+
+/* ------------------------------
+   MENÚ DE NAVEGACIÓN
+   ------------------------------ */
+#menu {
+  background-color: #8ea9c4;
+  display: flex;
+  justify-content: center;
+  padding: 0.5rem 0;
+  border-radius: 0 0 30px 30px;
+}
+
+#menu ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+#menuprincipal {
+  background-color: #f8fbfc;
+  border-radius: 25px;
+  padding: 0.6rem 1.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+}
+
+#menuprincipal:hover {
+  background-color: #ffffff;
+  transform: translateY(-3px);
+}
+
+a {
+  text-decoration: none;
+  color: #002b44;
+  font-weight: 600;
+}
+
+/* ------------------------------
+   SLIDER
+   ------------------------------ */
+.slideshow-container {
+  max-width: 800px;
+  position: relative;
+  margin: 2rem auto;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.mySlides {
+  display: none;
+}
+
+.mySlides img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 22px;
+  transition: 0.6s ease;
+  user-select: none;
+}
+
+.next {
+  right: 0;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.dot {
+  cursor: pointer;
+  height: 14px;
+  width: 14px;
+  margin: 0 3px;
+  background-color: #8ea9c4;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.4s;
+}
+
+.active, .dot:hover {
+  background-color: #5c7fa4;
+}
+
+/* ------------------------------
+   CONTENIDO
+   ------------------------------ */
+.contenido {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem 1.5rem;
+}
+
+.bloque {
+  background-color: #f8fbfc;
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.bloque:hover {
+  transform: scale(1.01);
+}
+
+.bloque h2 {
+  color: #2f4b63;
+  margin-bottom: 0.8rem;
+  font-size: 1.4rem;
+}
+
+.bloque p {
+  font-size: 1rem;
+  text-align: justify;
+}
+
+/* Bloques dobles */
+.doble {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.columna {
+  flex: 1 1 45%;
+  background-color: #eaf0f5;
+  border-radius: 20px;
+  padding: 1rem;
+}
+
+.columna h2 {
+  color: #2f4b63;
+  margin-bottom: 0.5rem;
+}
+
+.columna ul {
+  margin-left: 1rem;
+}
+
+.columna li {
+  margin-bottom: 0.5rem;
+}
+
+/* ------------------------------
+   PIE DE PÁGINA
+   ------------------------------ */
+footer {
+  background-color: #8ea9c4;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-radius: 40px 40px 0 0;
+  font-size: 0.95rem;
+  margin-top: 2rem;
+}
+
+.info-footer p {
+  margin: 3px 0;
+}
+
+.copy {
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+/* ------------------------------
+   ANIMACIÓN DEL SLIDER
+   ------------------------------ */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.3s;
+}
+
+@keyframes fade {
+  from { opacity: 0.5; }
+  to { opacity: 1; }
+}
+
+
+
